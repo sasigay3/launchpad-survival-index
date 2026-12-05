@@ -1,0 +1,10 @@
+# Secrets — never commit a real key (see .env.example)
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
