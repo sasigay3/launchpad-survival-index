@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:45:23.947797+00:00",
+  "generated_at": "2026-12-10T04:17:39.231644+00:00",
   "tracking_since": "2026-12-05",
   "alive_definition": "Pool reserve >= $10,000 USD and at least one transaction (buy or sell) in the last 24h, measured on the check date.",
   "checkpoints_days": [
@@ -10,8 +10,8 @@
     14,
     30
   ],
-  "registered_pools_total": 781,
-  "cohort_pools_total": 490,
+  "registered_pools_total": 1078,
+  "cohort_pools_total": 675,
   "cohorts": {
     "2026-12-05": {
       "first_seen": "2026-12-05",
@@ -33,6 +33,216 @@
           "n_checked": 490,
           "alive_n": 33,
           "alive_pct": 6.7
+        },
+        "1": {
+          "n_checked": 490,
+          "alive_n": 21,
+          "alive_pct": 4.3
+        },
+        "3": {
+          "n_checked": 489,
+          "alive_n": 9,
+          "alive_pct": 1.8
+        },
+        "7": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "14": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "30": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        }
+      }
+    },
+    "2026-12-06": {
+      "first_seen": "2026-12-06",
+      "n": 74,
+      "by_launchpad": {
+        "LetsBONK": 11,
+        "Meteora": 3,
+        "Meteora DBC": 1,
+        "pump.fun": 39,
+        "pump.fun (PumpSwap)": 20
+      },
+      "checkpoints": {
+        "0": {
+          "n_checked": 74,
+          "alive_n": 6,
+          "alive_pct": 8.1
+        },
+        "1": {
+          "n_checked": 74,
+          "alive_n": 1,
+          "alive_pct": 1.4
+        },
+        "3": {
+          "n_checked": 73,
+          "alive_n": 0,
+          "alive_pct": 0.0
+        },
+        "7": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "14": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "30": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        }
+      }
+    },
+    "2026-12-07": {
+      "first_seen": "2026-12-07",
+      "n": 35,
+      "by_launchpad": {
+        "LetsBONK": 4,
+        "Raydium": 2,
+        "pump.fun": 28,
+        "pump.fun (PumpSwap)": 1
+      },
+      "checkpoints": {
+        "0": {
+          "n_checked": 35,
+          "alive_n": 3,
+          "alive_pct": 8.6
+        },
+        "1": {
+          "n_checked": 35,
+          "alive_n": 1,
+          "alive_pct": 2.9
+        },
+        "3": {
+          "n_checked": 24,
+          "alive_n": 0,
+          "alive_pct": 0.0
+        },
+        "7": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "14": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "30": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        }
+      }
+    },
+    "2026-12-08": {
+      "first_seen": "2026-12-08",
+      "n": 15,
+      "by_launchpad": {
+        "Meteora DBC": 1,
+        "Moonshot": 7,
+        "pump.fun": 4,
+        "pump.fun (PumpSwap)": 3
+      },
+      "checkpoints": {
+        "0": {
+          "n_checked": 15,
+          "alive_n": 1,
+          "alive_pct": 6.7
+        },
+        "1": {
+          "n_checked": 3,
+          "alive_n": 0,
+          "alive_pct": 0.0
+        },
+        "3": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "7": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "14": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "30": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        }
+      }
+    },
+    "2026-12-09": {
+      "first_seen": "2026-12-09",
+      "n": 18,
+      "by_launchpad": {
+        "pump.fun": 16,
+        "pump.fun (PumpSwap)": 2
+      },
+      "checkpoints": {
+        "0": {
+          "n_checked": 18,
+          "alive_n": 8,
+          "alive_pct": 44.4
+        },
+        "1": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "3": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "7": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "14": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        },
+        "30": {
+          "n_checked": 0,
+          "alive_n": 0,
+          "alive_pct": null
+        }
+      }
+    },
+    "2026-12-10": {
+      "first_seen": "2026-12-10",
+      "n": 43,
+      "by_launchpad": {
+        "LetsBONK": 19,
+        "Meteora": 1,
+        "Meteora DBC": 1,
+        "pump.fun": 16,
+        "pump.fun (PumpSwap)": 6
+      },
+      "checkpoints": {
+        "0": {
+          "n_checked": 43,
+          "alive_n": 4,
+          "alive_pct": 9.3
         },
         "1": {
           "n_checked": 0,
@@ -63,22 +273,22 @@
     }
   },
   "pooled": {
-    "n": 490,
+    "n": 675,
     "checkpoints": {
       "0": {
-        "n_checked": 490,
-        "alive_n": 33,
-        "alive_pct": 6.7
+        "n_checked": 675,
+        "alive_n": 55,
+        "alive_pct": 8.1
       },
       "1": {
-        "n_checked": 0,
-        "alive_n": 0,
-        "alive_pct": null
+        "n_checked": 602,
+        "alive_n": 23,
+        "alive_pct": 3.8
       },
       "3": {
-        "n_checked": 0,
-        "alive_n": 0,
-        "alive_pct": null
+        "n_checked": 586,
+        "alive_n": 9,
+        "alive_pct": 1.5
       },
       "7": {
         "n_checked": 0,
@@ -99,22 +309,22 @@
   },
   "pooled_by_launchpad": {
     "LetsBONK": {
-      "n": 58,
+      "n": 92,
       "checkpoints": {
         "0": {
-          "n_checked": 58,
+          "n_checked": 92,
           "alive_n": 0,
           "alive_pct": 0.0
         },
         "1": {
-          "n_checked": 0,
+          "n_checked": 73,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 71,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -134,22 +344,22 @@
       }
     },
     "Meteora": {
-      "n": 14,
+      "n": 18,
       "checkpoints": {
         "0": {
-          "n_checked": 14,
+          "n_checked": 18,
           "alive_n": 0,
           "alive_pct": 0.0
         },
         "1": {
-          "n_checked": 0,
+          "n_checked": 17,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 17,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -169,22 +379,22 @@
       }
     },
     "Meteora DBC": {
-      "n": 59,
+      "n": 62,
       "checkpoints": {
         "0": {
-          "n_checked": 59,
+          "n_checked": 62,
           "alive_n": 3,
-          "alive_pct": 5.1
+          "alive_pct": 4.8
         },
         "1": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 61,
+          "alive_n": 2,
+          "alive_pct": 3.3
         },
         "3": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 60,
+          "alive_n": 1,
+          "alive_pct": 1.7
         },
         "7": {
           "n_checked": 0,
@@ -212,14 +422,14 @@
           "alive_pct": 0.0
         },
         "1": {
-          "n_checked": 0,
+          "n_checked": 19,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 19,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -239,22 +449,22 @@
       }
     },
     "Moonshot": {
-      "n": 20,
+      "n": 27,
       "checkpoints": {
         "0": {
-          "n_checked": 20,
+          "n_checked": 27,
           "alive_n": 0,
           "alive_pct": 0.0
         },
         "1": {
-          "n_checked": 0,
+          "n_checked": 21,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 20,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -282,14 +492,14 @@
           "alive_pct": 0.0
         },
         "1": {
-          "n_checked": 0,
+          "n_checked": 1,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 1,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -309,22 +519,22 @@
       }
     },
     "Raydium": {
-      "n": 12,
+      "n": 14,
       "checkpoints": {
         "0": {
-          "n_checked": 12,
-          "alive_n": 2,
-          "alive_pct": 16.7
+          "n_checked": 14,
+          "alive_n": 4,
+          "alive_pct": 28.6
         },
         "1": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 14,
+          "alive_n": 2,
+          "alive_pct": 14.3
         },
         "3": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 14,
+          "alive_n": 2,
+          "alive_pct": 14.3
         },
         "7": {
           "n_checked": 0,
@@ -352,14 +562,14 @@
           "alive_pct": 3.4
         },
         "1": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 58,
+          "alive_n": 1,
+          "alive_pct": 1.7
         },
         "3": {
-          "n_checked": 0,
+          "n_checked": 58,
           "alive_n": 0,
-          "alive_pct": null
+          "alive_pct": 0.0
         },
         "7": {
           "n_checked": 0,
@@ -379,22 +589,22 @@
       }
     },
     "pump.fun": {
-      "n": 224,
+      "n": 327,
       "checkpoints": {
         "0": {
-          "n_checked": 224,
-          "alive_n": 19,
-          "alive_pct": 8.5
+          "n_checked": 327,
+          "alive_n": 35,
+          "alive_pct": 10.7
         },
         "1": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 291,
+          "alive_n": 14,
+          "alive_pct": 4.8
         },
         "3": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 282,
+          "alive_n": 4,
+          "alive_pct": 1.4
         },
         "7": {
           "n_checked": 0,
@@ -414,22 +624,22 @@
       }
     },
     "pump.fun (PumpSwap)": {
-      "n": 25,
+      "n": 57,
       "checkpoints": {
         "0": {
-          "n_checked": 25,
-          "alive_n": 7,
-          "alive_pct": 28.0
+          "n_checked": 57,
+          "alive_n": 11,
+          "alive_pct": 19.3
         },
         "1": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 47,
+          "alive_n": 4,
+          "alive_pct": 8.5
         },
         "3": {
-          "n_checked": 0,
-          "alive_n": 0,
-          "alive_pct": null
+          "n_checked": 44,
+          "alive_n": 2,
+          "alive_pct": 4.5
         },
         "7": {
           "n_checked": 0,

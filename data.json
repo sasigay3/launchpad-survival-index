@@ -1,186 +1,146 @@
 {
-  "generated_at": "2026-12-05T06:46:07.273923+00:00",
+  "generated_at": "2026-12-10T03:10:52.192508+00:00",
   "network": "solana",
-  "sample_size": 743,
+  "sample_size": 64,
   "alive_definition": "Pool reserve >= $10,000 USD and 24h volume > $0 at snapshot time.",
   "headline_alive_pct_by_bucket": {
-    "<24h": 5.3,
-    "1-7d": 20.0,
-    "7-30d": 40.0,
-    "30d+": 71.7
+    "<24h": 2.6,
+    "1-7d": 27.3,
+    "7-30d": 50.0,
+    "30d+": 20.0
   },
   "overall": {
-    "n": 743,
-    "alive_n": 181,
-    "alive_pct": 24.4,
-    "median_reserve_usd": 1794.53,
-    "median_volume_h24_usd": 5822.01,
-    "ge_1000": 78.2,
-    "ge_10000": 24.5,
-    "ge_50000": 17.2
+    "n": 64,
+    "alive_n": 8,
+    "alive_pct": 12.5,
+    "median_reserve_usd": 1791.96,
+    "median_volume_h24_usd": 1911.49,
+    "ge_1000": 85.9,
+    "ge_10000": 12.5,
+    "ge_50000": 7.8
   },
   "by_launchpad": {
     "Boop.fun": {
-      "n": 3,
+      "n": 4,
       "alive_n": 0,
       "alive_pct": 0.0,
-      "median_reserve_usd": 2233.66,
+      "median_reserve_usd": 1882.63,
       "median_volume_h24_usd": 0.0,
       "ge_1000": 100.0,
       "ge_10000": 0.0,
       "ge_50000": 0.0
     },
     "LetsBONK": {
-      "n": 61,
-      "alive_n": 2,
-      "alive_pct": 3.3,
-      "median_reserve_usd": 1826.45,
-      "median_volume_h24_usd": 2548.99,
-      "ge_1000": 98.4,
-      "ge_10000": 3.3,
-      "ge_50000": 1.6
-    },
-    "Meteora": {
-      "n": 52,
-      "alive_n": 34,
-      "alive_pct": 65.4,
-      "median_reserve_usd": 74222.45,
-      "median_volume_h24_usd": 1035763.06,
-      "ge_1000": 90.4,
-      "ge_10000": 65.4,
-      "ge_50000": 53.8
-    },
-    "Meteora DBC": {
-      "n": 62,
-      "alive_n": 3,
-      "alive_pct": 4.8,
-      "median_reserve_usd": 0.0,
-      "median_volume_h24_usd": 7488.19,
-      "ge_1000": 16.1,
-      "ge_10000": 4.8,
-      "ge_50000": 1.6
-    },
-    "Moonit": {
-      "n": 60,
-      "alive_n": 0,
-      "alive_pct": 0.0,
-      "median_reserve_usd": 1491.87,
-      "median_volume_h24_usd": 0.0,
-      "ge_1000": 98.3,
-      "ge_10000": 0.0,
+      "n": 20,
+      "alive_n": 1,
+      "alive_pct": 5.0,
+      "median_reserve_usd": 2027.27,
+      "median_volume_h24_usd": 2956.63,
+      "ge_1000": 100.0,
+      "ge_10000": 5.0,
       "ge_50000": 0.0
     },
-    "Moonshot": {
-      "n": 61,
-      "alive_n": 4,
-      "alive_pct": 6.6,
-      "median_reserve_usd": 4751.93,
-      "median_volume_h24_usd": 7.67,
-      "ge_1000": 100.0,
-      "ge_10000": 8.2,
-      "ge_50000": 1.6
-    },
-    "Orca": {
-      "n": 16,
-      "alive_n": 15,
-      "alive_pct": 93.8,
-      "median_reserve_usd": 588491.65,
-      "median_volume_h24_usd": 2601999.88,
-      "ge_1000": 100.0,
-      "ge_10000": 93.8,
-      "ge_50000": 87.5
-    },
-    "Other venues": {
+    "Meteora": {
       "n": 1,
       "alive_n": 0,
       "alive_pct": 0.0,
-      "median_reserve_usd": 1638.0,
-      "median_volume_h24_usd": 140.64,
+      "median_reserve_usd": 0.01,
+      "median_volume_h24_usd": 0.03,
+      "ge_1000": 0.0,
+      "ge_10000": 0.0,
+      "ge_50000": 0.0
+    },
+    "Meteora DBC": {
+      "n": 1,
+      "alive_n": 0,
+      "alive_pct": 0.0,
+      "median_reserve_usd": 0.02,
+      "median_volume_h24_usd": 0.01,
+      "ge_1000": 0.0,
+      "ge_10000": 0.0,
+      "ge_50000": 0.0
+    },
+    "Other venues": {
+      "n": 2,
+      "alive_n": 0,
+      "alive_pct": 0.0,
+      "median_reserve_usd": 3884.34,
+      "median_volume_h24_usd": 0.0,
       "ge_1000": 100.0,
       "ge_10000": 0.0,
       "ge_50000": 0.0
     },
     "Raydium": {
-      "n": 58,
-      "alive_n": 43,
-      "alive_pct": 74.1,
-      "median_reserve_usd": 109464.21,
-      "median_volume_h24_usd": 230385.09,
-      "ge_1000": 91.4,
-      "ge_10000": 74.1,
-      "ge_50000": 55.2
-    },
-    "Raydium LaunchLab": {
-      "n": 62,
-      "alive_n": 3,
-      "alive_pct": 4.8,
-      "median_reserve_usd": 1596.79,
-      "median_volume_h24_usd": 2589.26,
-      "ge_1000": 67.7,
-      "ge_10000": 4.8,
+      "n": 1,
+      "alive_n": 0,
+      "alive_pct": 0.0,
+      "median_reserve_usd": 9412.47,
+      "median_volume_h24_usd": 0.0,
+      "ge_1000": 100.0,
+      "ge_10000": 0.0,
       "ge_50000": 0.0
     },
     "pump.fun": {
-      "n": 276,
-      "alive_n": 65,
-      "alive_pct": 23.6,
-      "median_reserve_usd": 1393.45,
-      "median_volume_h24_usd": 47072.27,
-      "ge_1000": 77.5,
-      "ge_10000": 23.6,
-      "ge_50000": 15.9
+      "n": 29,
+      "alive_n": 6,
+      "alive_pct": 20.7,
+      "median_reserve_usd": 1271.16,
+      "median_volume_h24_usd": 1394.56,
+      "ge_1000": 93.1,
+      "ge_10000": 20.7,
+      "ge_50000": 13.8
     },
     "pump.fun (PumpSwap)": {
-      "n": 31,
-      "alive_n": 12,
-      "alive_pct": 38.7,
-      "median_reserve_usd": 99.36,
-      "median_volume_h24_usd": 2038241.7,
-      "ge_1000": 48.4,
-      "ge_10000": 38.7,
-      "ge_50000": 22.6
+      "n": 6,
+      "alive_n": 1,
+      "alive_pct": 16.7,
+      "median_reserve_usd": 0.03,
+      "median_volume_h24_usd": 18850738.49,
+      "ge_1000": 16.7,
+      "ge_10000": 16.7,
+      "ge_50000": 16.7
     }
   },
   "by_bucket": {
     "<24h": {
-      "n": 435,
-      "alive_n": 23,
-      "alive_pct": 5.3,
-      "median_reserve_usd": 1343.83,
-      "median_volume_h24_usd": 4136.46,
-      "ge_1000": 66.2,
-      "ge_10000": 5.3,
-      "ge_50000": 1.4
+      "n": 39,
+      "alive_n": 1,
+      "alive_pct": 2.6,
+      "median_reserve_usd": 1689.38,
+      "median_volume_h24_usd": 4313.51,
+      "ge_1000": 76.9,
+      "ge_10000": 2.6,
+      "ge_50000": 2.6
     },
     "1-7d": {
-      "n": 100,
-      "alive_n": 20,
-      "alive_pct": 20.0,
-      "median_reserve_usd": 1787.47,
-      "median_volume_h24_usd": 207.02,
-      "ge_1000": 94.0,
-      "ge_10000": 20.0,
-      "ge_50000": 11.0
+      "n": 11,
+      "alive_n": 3,
+      "alive_pct": 27.3,
+      "median_reserve_usd": 1269.13,
+      "median_volume_h24_usd": 0.0,
+      "ge_1000": 100.0,
+      "ge_10000": 27.3,
+      "ge_50000": 27.3
     },
     "7-30d": {
-      "n": 35,
-      "alive_n": 14,
-      "alive_pct": 40.0,
-      "median_reserve_usd": 5392.54,
-      "median_volume_h24_usd": 28.76,
-      "ge_1000": 82.9,
-      "ge_10000": 40.0,
-      "ge_50000": 8.6
+      "n": 4,
+      "alive_n": 2,
+      "alive_pct": 50.0,
+      "median_reserve_usd": 15649.76,
+      "median_volume_h24_usd": 7512.84,
+      "ge_1000": 100.0,
+      "ge_10000": 50.0,
+      "ge_50000": 0.0
     },
     "30d+": {
-      "n": 173,
-      "alive_n": 124,
-      "alive_pct": 71.7,
-      "median_reserve_usd": 124390.87,
-      "median_volume_h24_usd": 385160.11,
-      "ge_1000": 98.3,
-      "ge_10000": 72.3,
-      "ge_50000": 62.4
+      "n": 10,
+      "alive_n": 2,
+      "alive_pct": 20.0,
+      "median_reserve_usd": 2473.95,
+      "median_volume_h24_usd": 0.0,
+      "ge_1000": 100.0,
+      "ge_10000": 20.0,
+      "ge_50000": 10.0
     }
   },
   "by_launchpad_bucket": {
@@ -195,10 +155,10 @@
         "n": 0
       },
       "30d+": {
-        "n": 3,
+        "n": 4,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 2233.66,
+        "median_reserve_usd": 1882.63,
         "median_volume_h24_usd": 0.0,
         "ge_1000": 100.0,
         "ge_10000": 0.0,
@@ -207,12 +167,12 @@
     },
     "LetsBONK": {
       "<24h": {
-        "n": 58,
+        "n": 19,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 1815.88,
-        "median_volume_h24_usd": 2569.34,
-        "ge_1000": 98.3,
+        "median_reserve_usd": 2019.0,
+        "median_volume_h24_usd": 3791.19,
+        "ge_1000": 100.0,
         "ge_10000": 0.0,
         "ge_50000": 0.0
       },
@@ -223,188 +183,48 @@
         "n": 0
       },
       "30d+": {
-        "n": 3,
-        "alive_n": 2,
-        "alive_pct": 66.7,
-        "median_reserve_usd": 16599.19,
-        "median_volume_h24_usd": 42.99,
+        "n": 1,
+        "alive_n": 1,
+        "alive_pct": 100.0,
+        "median_reserve_usd": 16552.98,
+        "median_volume_h24_usd": 5.32,
         "ge_1000": 100.0,
-        "ge_10000": 66.7,
-        "ge_50000": 33.3
+        "ge_10000": 100.0,
+        "ge_50000": 0.0
       }
     },
     "Meteora": {
       "<24h": {
-        "n": 6,
+        "n": 1,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 746.45,
-        "median_volume_h24_usd": 896.19,
-        "ge_1000": 50.0,
+        "median_reserve_usd": 0.01,
+        "median_volume_h24_usd": 0.03,
+        "ge_1000": 0.0,
         "ge_10000": 0.0,
         "ge_50000": 0.0
       },
       "1-7d": {
-        "n": 8,
-        "alive_n": 1,
-        "alive_pct": 12.5,
-        "median_reserve_usd": 1971.26,
-        "median_volume_h24_usd": 599440.57,
-        "ge_1000": 87.5,
-        "ge_10000": 12.5,
-        "ge_50000": 12.5
+        "n": 0
       },
       "7-30d": {
-        "n": 3,
-        "alive_n": 3,
-        "alive_pct": 100.0,
-        "median_reserve_usd": 25055.03,
-        "median_volume_h24_usd": 1118526.3,
-        "ge_1000": 100.0,
-        "ge_10000": 100.0,
-        "ge_50000": 0.0
+        "n": 0
       },
       "30d+": {
-        "n": 35,
-        "alive_n": 30,
-        "alive_pct": 85.7,
-        "median_reserve_usd": 132016.64,
-        "median_volume_h24_usd": 1516766.89,
-        "ge_1000": 97.1,
-        "ge_10000": 85.7,
-        "ge_50000": 77.1
+        "n": 0
       }
     },
     "Meteora DBC": {
       "<24h": {
-        "n": 57,
-        "alive_n": 3,
-        "alive_pct": 5.3,
-        "median_reserve_usd": 0.0,
-        "median_volume_h24_usd": 7455.99,
-        "ge_1000": 14.0,
-        "ge_10000": 5.3,
-        "ge_50000": 1.8
-      },
-      "1-7d": {
-        "n": 2,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 0.0,
-        "median_volume_h24_usd": 2497.31,
-        "ge_1000": 0.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "7-30d": {
         "n": 1,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 860.53,
-        "median_volume_h24_usd": 14053.18,
+        "median_reserve_usd": 0.02,
+        "median_volume_h24_usd": 0.01,
         "ge_1000": 0.0,
         "ge_10000": 0.0,
         "ge_50000": 0.0
       },
-      "30d+": {
-        "n": 2,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 3889.07,
-        "median_volume_h24_usd": 37880.83,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      }
-    },
-    "Moonit": {
-      "<24h": {
-        "n": 14,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 1267.82,
-        "median_volume_h24_usd": 0.29,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "1-7d": {
-        "n": 35,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 1612.47,
-        "median_volume_h24_usd": 0.0,
-        "ge_1000": 97.1,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "7-30d": {
-        "n": 2,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 1471.77,
-        "median_volume_h24_usd": 0.0,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "30d+": {
-        "n": 9,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 1643.43,
-        "median_volume_h24_usd": 0.0,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      }
-    },
-    "Moonshot": {
-      "<24h": {
-        "n": 15,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 4649.28,
-        "median_volume_h24_usd": 2.5,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "1-7d": {
-        "n": 16,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 4611.55,
-        "median_volume_h24_usd": 12.59,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "7-30d": {
-        "n": 11,
-        "alive_n": 1,
-        "alive_pct": 9.1,
-        "median_reserve_usd": 4790.54,
-        "median_volume_h24_usd": 7.93,
-        "ge_1000": 100.0,
-        "ge_10000": 9.1,
-        "ge_50000": 9.1
-      },
-      "30d+": {
-        "n": 19,
-        "alive_n": 3,
-        "alive_pct": 15.8,
-        "median_reserve_usd": 5055.4,
-        "median_volume_h24_usd": 6.17,
-        "ge_1000": 100.0,
-        "ge_10000": 21.1,
-        "ge_50000": 0.0
-      }
-    },
-    "Orca": {
-      "<24h": {
-        "n": 0
-      },
       "1-7d": {
         "n": 0
       },
@@ -412,32 +232,32 @@
         "n": 0
       },
       "30d+": {
-        "n": 16,
-        "alive_n": 15,
-        "alive_pct": 93.8,
-        "median_reserve_usd": 588491.65,
-        "median_volume_h24_usd": 2601999.88,
-        "ge_1000": 100.0,
-        "ge_10000": 93.8,
-        "ge_50000": 87.5
+        "n": 0
       }
     },
     "Other venues": {
       "<24h": {
+        "n": 0
+      },
+      "1-7d": {
         "n": 1,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 1638.0,
-        "median_volume_h24_usd": 140.64,
+        "median_reserve_usd": 1567.03,
+        "median_volume_h24_usd": 0.0,
         "ge_1000": 100.0,
         "ge_10000": 0.0,
         "ge_50000": 0.0
       },
-      "1-7d": {
-        "n": 0
-      },
       "7-30d": {
-        "n": 0
+        "n": 1,
+        "alive_n": 0,
+        "alive_pct": 0.0,
+        "median_reserve_usd": 6201.65,
+        "median_volume_h24_usd": 0.0,
+        "ge_1000": 100.0,
+        "ge_10000": 0.0,
+        "ge_50000": 0.0
       },
       "30d+": {
         "n": 0
@@ -445,83 +265,20 @@
     },
     "Raydium": {
       "<24h": {
-        "n": 12,
-        "alive_n": 2,
-        "alive_pct": 16.7,
-        "median_reserve_usd": 3256.05,
-        "median_volume_h24_usd": 186436.75,
-        "ge_1000": 75.0,
-        "ge_10000": 16.7,
-        "ge_50000": 0.0
+        "n": 0
       },
       "1-7d": {
+        "n": 0
+      },
+      "7-30d": {
+        "n": 0
+      },
+      "30d+": {
         "n": 1,
-        "alive_n": 1,
-        "alive_pct": 100.0,
-        "median_reserve_usd": 55251.18,
-        "median_volume_h24_usd": 242124.46,
-        "ge_1000": 100.0,
-        "ge_10000": 100.0,
-        "ge_50000": 100.0
-      },
-      "7-30d": {
-        "n": 4,
-        "alive_n": 4,
-        "alive_pct": 100.0,
-        "median_reserve_usd": 35206.95,
-        "median_volume_h24_usd": 143202.3,
-        "ge_1000": 100.0,
-        "ge_10000": 100.0,
-        "ge_50000": 25.0
-      },
-      "30d+": {
-        "n": 41,
-        "alive_n": 36,
-        "alive_pct": 87.8,
-        "median_reserve_usd": 433951.86,
-        "median_volume_h24_usd": 326281.58,
-        "ge_1000": 95.1,
-        "ge_10000": 87.8,
-        "ge_50000": 73.2
-      }
-    },
-    "Raydium LaunchLab": {
-      "<24h": {
-        "n": 56,
-        "alive_n": 2,
-        "alive_pct": 3.6,
-        "median_reserve_usd": 1564.69,
-        "median_volume_h24_usd": 4782.78,
-        "ge_1000": 64.3,
-        "ge_10000": 3.6,
-        "ge_50000": 0.0
-      },
-      "1-7d": {
-        "n": 2,
         "alive_n": 0,
         "alive_pct": 0.0,
-        "median_reserve_usd": 3661.66,
-        "median_volume_h24_usd": 10381.54,
-        "ge_1000": 100.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
-      },
-      "7-30d": {
-        "n": 2,
-        "alive_n": 1,
-        "alive_pct": 50.0,
-        "median_reserve_usd": 10258.5,
-        "median_volume_h24_usd": 27.23,
-        "ge_1000": 100.0,
-        "ge_10000": 50.0,
-        "ge_50000": 0.0
-      },
-      "30d+": {
-        "n": 2,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 5945.27,
-        "median_volume_h24_usd": 1269.84,
+        "median_reserve_usd": 9412.47,
+        "median_volume_h24_usd": 0.0,
         "ge_1000": 100.0,
         "ge_10000": 0.0,
         "ge_50000": 0.0
@@ -529,353 +286,213 @@
     },
     "pump.fun": {
       "<24h": {
-        "n": 195,
-        "alive_n": 10,
-        "alive_pct": 5.1,
-        "median_reserve_usd": 1285.31,
-        "median_volume_h24_usd": 1711.56,
-        "ge_1000": 70.3,
-        "ge_10000": 5.1,
-        "ge_50000": 1.5
+        "n": 12,
+        "alive_n": 0,
+        "alive_pct": 0.0,
+        "median_reserve_usd": 1217.05,
+        "median_volume_h24_usd": 29205.44,
+        "ge_1000": 83.3,
+        "ge_10000": 0.0,
+        "ge_50000": 0.0
       },
       "1-7d": {
-        "n": 32,
-        "alive_n": 17,
-        "alive_pct": 53.1,
-        "median_reserve_usd": 15033.84,
-        "median_volume_h24_usd": 119723.25,
+        "n": 10,
+        "alive_n": 3,
+        "alive_pct": 30.0,
+        "median_reserve_usd": 1267.6,
+        "median_volume_h24_usd": 13410.39,
         "ge_1000": 100.0,
-        "ge_10000": 53.1,
-        "ge_50000": 25.0
+        "ge_10000": 30.0,
+        "ge_50000": 30.0
       },
       "7-30d": {
-        "n": 11,
-        "alive_n": 5,
-        "alive_pct": 45.5,
-        "median_reserve_usd": 5807.24,
-        "median_volume_h24_usd": 6175.84,
-        "ge_1000": 63.6,
-        "ge_10000": 45.5,
-        "ge_50000": 9.1
+        "n": 3,
+        "alive_n": 2,
+        "alive_pct": 66.7,
+        "median_reserve_usd": 25097.86,
+        "median_volume_h24_usd": 14999.72,
+        "ge_1000": 100.0,
+        "ge_10000": 66.7,
+        "ge_50000": 0.0
       },
       "30d+": {
-        "n": 38,
-        "alive_n": 33,
-        "alive_pct": 86.8,
-        "median_reserve_usd": 201864.59,
-        "median_volume_h24_usd": 293199.03,
+        "n": 4,
+        "alive_n": 1,
+        "alive_pct": 25.0,
+        "median_reserve_usd": 2930.43,
+        "median_volume_h24_usd": 0.1,
         "ge_1000": 100.0,
-        "ge_10000": 86.8,
-        "ge_50000": 84.2
+        "ge_10000": 25.0,
+        "ge_50000": 25.0
       }
     },
     "pump.fun (PumpSwap)": {
       "<24h": {
-        "n": 21,
-        "alive_n": 6,
-        "alive_pct": 28.6,
-        "median_reserve_usd": 0.01,
-        "median_volume_h24_usd": 4027987.47,
-        "ge_1000": 38.1,
-        "ge_10000": 28.6,
-        "ge_50000": 9.5
+        "n": 6,
+        "alive_n": 1,
+        "alive_pct": 16.7,
+        "median_reserve_usd": 0.03,
+        "median_volume_h24_usd": 18850738.49,
+        "ge_1000": 16.7,
+        "ge_10000": 16.7,
+        "ge_50000": 16.7
       },
       "1-7d": {
-        "n": 4,
-        "alive_n": 1,
-        "alive_pct": 25.0,
-        "median_reserve_usd": 4769.25,
-        "median_volume_h24_usd": 10793383.99,
-        "ge_1000": 50.0,
-        "ge_10000": 25.0,
-        "ge_50000": 25.0
+        "n": 0
       },
       "7-30d": {
-        "n": 1,
-        "alive_n": 0,
-        "alive_pct": 0.0,
-        "median_reserve_usd": 99.36,
-        "median_volume_h24_usd": 0.0,
-        "ge_1000": 0.0,
-        "ge_10000": 0.0,
-        "ge_50000": 0.0
+        "n": 0
       },
       "30d+": {
-        "n": 5,
-        "alive_n": 5,
-        "alive_pct": 100.0,
-        "median_reserve_usd": 84132.86,
-        "median_volume_h24_usd": 473770.55,
-        "ge_1000": 100.0,
-        "ge_10000": 100.0,
-        "ge_50000": 80.0
+        "n": 0
       }
     }
   },
   "top_survivors": [
     {
-      "pool": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
-      "name": "PYUSD / USDC",
-      "dex": "orca",
-      "launchpad": "Orca",
-      "attribution": "snapshot merge",
-      "base_token": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
-      "created_at": "2024-05-29T03:06:00Z",
-      "age_days": 920.153,
-      "bucket": "30d+",
-      "reserve_usd": 16255854.5,
-      "volume_h24_usd": 18996677.91,
-      "txns_h24": 3776,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
-      "name": "SOL / USDC",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "So11111111111111111111111111111111111111112",
-      "created_at": "2026-05-01T00:00:00Z",
-      "age_days": 218.282,
-      "bucket": "30d+",
-      "reserve_usd": 9470710.19,
-      "volume_h24_usd": 13408937.68,
-      "txns_h24": 52686,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
-      "name": "ANTFUN / USDT",
-      "dex": "meteora",
-      "launchpad": "Meteora",
-      "attribution": "snapshot merge",
-      "base_token": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
-      "created_at": "2026-07-10T04:29:57Z",
-      "age_days": 148.095,
-      "bucket": "30d+",
-      "reserve_usd": 8737820.94,
-      "volume_h24_usd": 316269.3,
-      "txns_h24": 4287,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
-      "name": "BOME / SOL",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
-      "created_at": "2026-05-01T00:03:46Z",
-      "age_days": 218.279,
-      "bucket": "30d+",
-      "reserve_usd": 7713839.78,
-      "volume_h24_usd": 1730089.3,
-      "txns_h24": 11186,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
-      "name": "RAY / USDC",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-      "created_at": "2026-05-01T00:00:01Z",
-      "age_days": 218.282,
-      "bucket": "30d+",
-      "reserve_usd": 5096317.19,
-      "volume_h24_usd": 2634205.96,
-      "txns_h24": 11940,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
-      "name": "MEW / SOL",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
-      "created_at": "2024-03-26T05:26:00Z",
-      "age_days": 984.056,
-      "bucket": "30d+",
-      "reserve_usd": 5033209.22,
-      "volume_h24_usd": 898481.29,
-      "txns_h24": 2950,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "SHB3w9fXd6b1xpu17iuJg66BLxEcpRqX9WeXuvXwVxq",
-      "name": "ACR / SOL",
+      "pool": "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk",
+      "name": "AU79 / SOL",
       "dex": "pumpswap",
       "launchpad": "pump.fun",
-      "attribution": "snapshot merge",
-      "base_token": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
-      "created_at": "2026-12-03T21:04:00Z",
-      "age_days": 1.404,
+      "attribution": "token suffix 'pump'",
+      "base_token": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+      "created_at": "2026-12-09T01:18:46Z",
+      "age_days": 1.078,
       "bucket": "1-7d",
-      "reserve_usd": 3720475.49,
-      "volume_h24_usd": 427123.29,
-      "txns_h24": 81436,
-      "fdv_usd": 0.0,
+      "reserve_usd": 1551908.17,
+      "volume_h24_usd": 1166175.27,
+      "txns_h24": 43859,
+      "fdv_usd": 555380716.56,
       "alive": true,
-      "source": "merged-2026-12-05-runs"
+      "source": "dex:pumpswap"
     },
     {
-      "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
-      "name": "Fartcoin / SOL",
-      "dex": "raydium",
+      "pool": "8LRRZjca6D91B2zovK24AHcSzoJSF6Ny5eReBeMeBZJF",
+      "name": "AU79 / SOL",
+      "dex": "pumpswap",
       "launchpad": "pump.fun",
-      "attribution": "snapshot merge",
-      "base_token": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-      "created_at": "2024-10-18T06:09:47Z",
-      "age_days": 778.025,
-      "bucket": "30d+",
-      "reserve_usd": 3510239.13,
-      "volume_h24_usd": 2377153.29,
-      "txns_h24": 7124,
-      "fdv_usd": 0.0,
+      "attribution": "token suffix 'pump'",
+      "base_token": "H48h6c9er45UCrRhTwwjFCgXjTTVVYnZCXqQf5TYpump",
+      "created_at": "2026-12-08T21:59:44Z",
+      "age_days": 1.216,
+      "bucket": "1-7d",
+      "reserve_usd": 1028204.49,
+      "volume_h24_usd": 165497.84,
+      "txns_h24": 56595,
+      "fdv_usd": 245974660.27,
       "alive": true,
-      "source": "merged-2026-12-05-runs"
+      "source": "dex:pumpswap"
     },
     {
-      "pool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
-      "name": "$WIF / SOL",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-      "created_at": "2023-11-20T20:10:04Z",
-      "age_days": 1110.442,
-      "bucket": "30d+",
-      "reserve_usd": 3321233.18,
-      "volume_h24_usd": 884626.58,
-      "txns_h24": 6427,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-      "name": "TRUMP / USDC",
-      "dex": "meteora",
-      "launchpad": "Meteora",
-      "attribution": "snapshot merge",
-      "base_token": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-      "created_at": "2025-01-18T06:53:58Z",
-      "age_days": 685.995,
-      "bucket": "30d+",
-      "reserve_usd": 3103075.56,
-      "volume_h24_usd": 3241999.17,
-      "txns_h24": 10835,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
-      "name": "WETH / SOL",
-      "dex": "orca",
-      "launchpad": "Orca",
-      "attribution": "snapshot merge",
-      "base_token": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
-      "created_at": "2026-05-01T00:00:04Z",
-      "age_days": 218.282,
-      "bucket": "30d+",
-      "reserve_usd": 3098230.49,
-      "volume_h24_usd": 39760312.08,
-      "txns_h24": 52249,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
-      "name": "RAY / SOL",
-      "dex": "raydium",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-      "created_at": "2026-05-01T00:00:11Z",
-      "age_days": 218.282,
-      "bucket": "30d+",
-      "reserve_usd": 2867674.21,
-      "volume_h24_usd": 681379.8,
-      "txns_h24": 3185,
-      "fdv_usd": 0.0,
-      "alive": true,
-      "source": "merged-2026-12-05-runs"
-    },
-    {
-      "pool": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-      "name": "jellyjelly / SOL",
-      "dex": "raydium",
+      "pool": "9WnKp2gkitWJ8BN9PrmWAKxmS6LrrxZq9cPeJk2oz4En",
+      "name": "AU79 / SOL",
+      "dex": "pumpswap",
       "launchpad": "pump.fun",
-      "attribution": "snapshot merge",
-      "base_token": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-      "created_at": "2026-05-01T00:01:50Z",
-      "age_days": 218.281,
-      "bucket": "30d+",
-      "reserve_usd": 2786692.89,
-      "volume_h24_usd": 697654.02,
-      "txns_h24": 4341,
-      "fdv_usd": 0.0,
+      "attribution": "token suffix 'pump'",
+      "base_token": "Ry6JNmyUZ4BehgEg64iGkVJjww4mmWuUXHFAdegpump",
+      "created_at": "2026-12-09T01:54:27Z",
+      "age_days": 1.053,
+      "bucket": "1-7d",
+      "reserve_usd": 366468.2,
+      "volume_h24_usd": 243902.57,
+      "txns_h24": 47805,
+      "fdv_usd": 31289612.19,
       "alive": true,
-      "source": "merged-2026-12-05-runs"
+      "source": "dex:pumpswap"
     },
     {
-      "pool": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
-      "name": "CARDS / USDC",
-      "dex": "raydium-clmm",
-      "launchpad": "Raydium",
-      "attribution": "snapshot merge",
-      "base_token": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
-      "created_at": "2025-08-29T18:54:46Z",
-      "age_days": 462.494,
+      "pool": "Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU",
+      "name": "GOLD / SOL",
+      "dex": "pumpswap",
+      "launchpad": "pump.fun",
+      "attribution": "token suffix 'pump'",
+      "base_token": "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump",
+      "created_at": "2026-06-21T18:50:21Z",
+      "age_days": 171.348,
       "bucket": "30d+",
-      "reserve_usd": 2761038.15,
-      "volume_h24_usd": 2466806.11,
-      "txns_h24": 22565,
-      "fdv_usd": 0.0,
+      "reserve_usd": 125693.29,
+      "volume_h24_usd": 8775.76,
+      "txns_h24": 46301,
+      "fdv_usd": 3332226.29,
       "alive": true,
-      "source": "merged-2026-12-05-runs"
+      "source": "dex:pumpswap"
     },
     {
-      "pool": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
-      "name": "CASH / USDC",
-      "dex": "orca",
-      "launchpad": "Orca",
-      "attribution": "snapshot merge",
-      "base_token": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
-      "created_at": "2026-05-01T00:07:21Z",
-      "age_days": 218.277,
-      "bucket": "30d+",
-      "reserve_usd": 2664780.86,
-      "volume_h24_usd": 1442115.47,
-      "txns_h24": 7924,
-      "fdv_usd": 0.0,
+      "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "name": "QEPE / WBTC",
+      "dex": "pumpswap",
+      "launchpad": "pump.fun (PumpSwap)",
+      "attribution": "pool DEX",
+      "base_token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "created_at": "2026-12-09T23:20:45Z",
+      "age_days": 0.16,
+      "bucket": "<24h",
+      "reserve_usd": 98714.05,
+      "volume_h24_usd": 2767559.05,
+      "txns_h24": 56671,
+      "fdv_usd": 863107.79,
       "alive": true,
-      "source": "merged-2026-12-05-runs"
+      "source": "dex:pumpswap"
+    },
+    {
+      "pool": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+      "name": "FUNNY / SOL",
+      "dex": "pumpswap",
+      "launchpad": "pump.fun",
+      "attribution": "token suffix 'pump'",
+      "base_token": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "created_at": "2026-12-01T14:40:19Z",
+      "age_days": 8.521,
+      "bucket": "7-30d",
+      "reserve_usd": 40198.81,
+      "volume_h24_usd": 47180.39,
+      "txns_h24": 54612,
+      "fdv_usd": 368256.58,
+      "alive": true,
+      "source": "dex:pumpswap"
+    },
+    {
+      "pool": "4RLTAZp37cxrx1Lj5fo1gZn6vWf9PoS8CWVMMBbJBubR",
+      "name": "NAUGHTY / SOL",
+      "dex": "pumpswap",
+      "launchpad": "pump.fun",
+      "attribution": "token suffix 'pump'",
+      "base_token": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "created_at": "2026-11-30T23:32:03Z",
+      "age_days": 9.152,
+      "bucket": "7-30d",
+      "reserve_usd": 25097.86,
+      "volume_h24_usd": 14999.72,
+      "txns_h24": 52944,
+      "fdv_usd": 147979.91,
+      "alive": true,
+      "source": "dex:pumpswap"
+    },
+    {
+      "pool": "4qvv7cbNA1P7J8NG4i6yBNyJXthYntbPwxEJuJGVfBpU",
+      "name": "PARDON / USD1",
+      "dex": "letsbonk-fun",
+      "launchpad": "LetsBONK",
+      "attribution": "token suffix 'bonk'",
+      "base_token": "A38LewMbt9t9HvNUrsPtHQPHLfEPVT5rfadN4VqBbonk",
+      "created_at": "2025-12-19T17:05:48Z",
+      "age_days": 355.42,
+      "bucket": "30d+",
+      "reserve_usd": 16552.98,
+      "volume_h24_usd": 5.32,
+      "txns_h24": 14,
+      "fdv_usd": 16851.74,
+      "alive": true,
+      "source": "dex:letsbonk-fun"
     }
   ],
   "context": {
-    "sol_usd": 57.51,
+    "sol_usd": 60.89,
     "source": "CoinGecko Pro API (Analyst, via connector)"
   },
   "pro_sources": {
     "megafilter_new_pools_added": 20,
-    "note": "CoinGecko Pro (Analyst) megafilter sampled pools by creation-age window via the Muse connector (20 new pools in the final run, included in this merged sample); the helper's 4000-char output cap truncates list responses, so only complete pool objects salvaged from each response are counted (see README)."
+    "note": "CoinGecko Pro (Analyst) megafilter sampled pools by creation-age window via the Muse connector; the helper's 4000-char output cap truncates list responses, so only complete pool objects salvaged from each response are counted (see README)."
   },
   "methodology": {
     "sources": [
@@ -885,8 +502,7 @@
       "CoinGecko Pro /onchain/pools/megafilter (age-window targeted, Analyst plan)"
     ],
     "attribution": "Token mint suffix first ('pump' -> pump.fun, 'bonk' -> LetsBONK), otherwise the pool's DEX id mapped to a launchpad/venue.",
-    "bias_warning": "Cross-sectional snapshot: the <24h bucket is a near-census of new launches; older buckets are sampled from trending and per-DEX top pools, which over-represent survivors, so cross-section rates are UPPER bounds. Since 2026-12-05 the pipeline also tracks a true cohort (see cohort.json / the dashboard's cohort section): pools registered at launch and re-checked daily, whose survival rates are measured rather than bounded.",
-    "sample_note": "Today's cross-section merges two same-day pipeline runs (the free GeckoTerminal connection was intermittently dropping responses); deduped by pool address, fresher record wins. fdv_usd is 0 in merged records (not carried in snapshots)."
+    "bias_warning": "Cross-sectional snapshot: the <24h bucket is a near-census of new launches; older buckets are sampled from trending and per-DEX top pools, which over-represent survivors, so cross-section rates are UPPER bounds. Since 2026-12-05 the pipeline also tracks a true cohort (see cohort.json / the dashboard's cohort section): pools registered at launch and re-checked daily, whose survival rates are measured rather than bounded."
   },
   "attribution": "Data: GeckoTerminal by CoinGecko (CoinGecko onchain API)"
 }
