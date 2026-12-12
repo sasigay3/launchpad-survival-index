@@ -60,7 +60,7 @@ No pre-existing project was extended; there is no "built before 1 Dec" component
 
 ## Links
 
-- **Live demo:** <TODO: paste live demo URL>
+- **Live demo:** https://sasigay3.github.io/launchpad-survival-index/
 - **Public GitHub repo:** https://github.com/sasigay3/launchpad-survival-index
 - **Demo video (≤ 3 min):** <TODO: paste demo video URL — see DEMO_VIDEO.md for the recording plan>
 
