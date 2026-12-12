@@ -4,8 +4,8 @@
 **Track:** Analytics, Data & Media
 **Submission deadline:** 2026-12-15 23:59 UTC
 
-> Draft answers for the Superteam Earn submission form. Replace the three
-> placeholder links before submitting.
+> Draft answers for the Superteam Earn submission form. All links are final
+> except the demo-video URL, which is filled in once the video is uploaded.
 
 ---
 
@@ -62,7 +62,7 @@ No pre-existing project was extended; there is no "built before 1 Dec" component
 
 - **Live demo:** https://sasigay3.github.io/launchpad-survival-index/
 - **Public GitHub repo:** https://github.com/sasigay3/launchpad-survival-index
-- **Demo video (≤ 3 min):** <TODO: paste demo video URL — see DEMO_VIDEO.md for the recording plan>
+- **Demo video (≤ 3 min):** https://youtu.be/dFf-RnG7QMM
 
 ## Screenshots
 
