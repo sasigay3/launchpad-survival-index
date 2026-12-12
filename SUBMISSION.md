@@ -23,10 +23,10 @@ Thousands of tokens launch on Solana every day through pump.fun, LetsBONK, Raydi
 
 A pool counts as **alive** if it holds ≥ $10,000 in reserve (liquidity) and is still trading. The dashboard shows:
 
-- **Headline survival by pool age** (<24h · 1–7d · 7–30d · 30d+). In our 2026-12-05 sample of 680 unique Solana pools, only **4.5% of pools under 24h old** were alive, vs 23.5% at 1–7 days and 50.0% at 7–30 days.
-- **Survival by launchpad**, with liquidity-threshold shares ($1k / $10k / $50k) and medians. Launch venues differ dramatically from established DEXes in the same sample: LetsBONK 3.3% alive, Meteora DBC 3.3%, Raydium LaunchLab 4.9%, Moonit 0.0% — versus Raydium 74.1% and Orca 93.3%.
+- **Headline survival by pool age** (<24h · 1–7d · 7–30d · 30d+). In our 2026-12-12 sample of 723 unique Solana pools, only **7.0% of pools under 24h old** were alive, vs 24.1% at 1–7 days, 59.0% at 7–30 days and 66.7% at 30d+.
+- **Survival by launchpad**, with liquidity-threshold shares ($1k / $10k / $50k) and medians. Launch venues differ dramatically from established DEXes in the same sample: LetsBONK 3.3% alive, Raydium LaunchLab 1.7%, Moonit 0.0%, Moonshot 6.7% — versus Raydium 71.7%, Meteora 76.3% and Orca 100%.
 - **A launchpad × age matrix** and the biggest surviving pools.
-- **True cohort survival (tracked since 2026-12-05):** every daily run registers pools first seen at ≤ 2 days old into that day's launch cohort (428 pools in the first cohort) and re-checks them on later runs, so survival at 0/1/3/7/14/30 days is *measured on a fixed set of launches* — no survivor can enter a cohort late. Day-0 cohort survival was 6.3%. This fixes the survivorship bias that affects the cross-sectional view, and the dashboard labels the two measurements honestly: cross-section = upper bound, cohort = measured.
+- **True cohort survival (tracked since 2026-12-05):** every daily run registers pools first seen at ≤ 2 days old into that day's launch cohort (1,141 cohort pools across 8 cohort days as of 2026-12-12) and re-checks them on later runs, so survival at 0/1/3/7/14/30 days is *measured on a fixed set of launches* — no survivor can enter a cohort late. Measured pooled survival: **day-0 8.0% → day-1 3.8% → day-3 1.7% → day-7 1.0%** (the 2026-12-05 cohort, 490 pools checked at day 7, 5 still alive). This fixes the survivorship bias that affects the cross-sectional view, and the dashboard labels the two measurements honestly: cross-section = upper bound, cohort = measured.
 
 The pipeline is a single dependency-free Python script; the dashboard is one static HTML file with no build step, so any judge can run it end to end from the README.
 
@@ -53,7 +53,7 @@ Everything in this repository was built from scratch during the hackathon window
 
 - `pipeline.py` — dependency-free data pipeline: three-way sampling (new pools, trending pools, per-DEX pools), launchpad classification, survival aggregation, daily snapshot store, cohort registry and batched cohort re-checks.
 - `index.html` — the static dashboard: age-bucket cards, true-cohort section, per-launchpad bars and threshold table, launchpad × age matrix, biggest survivors, and an explicit methodology/bias section.
-- Daily snapshot + cohort infrastructure, run every day since 2026-12-05, so the 2026-12-05 launch cohort (428 pools) has measured checkpoints filling in at 1/3/7 days before the submission deadline.
+- Daily snapshot + cohort infrastructure, run every day since 2026-12-05, so the launch cohorts have measured 1/3/7-day checkpoints before the submission deadline (day-7: 1.0% of the 2026-12-05 cohort still alive).
 - README with setup steps, API/Solana usage, and an honest methodology & limitations section.
 
 No pre-existing project was extended; there is no "built before 1 Dec" component to declare.
